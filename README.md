@@ -1,11 +1,11 @@
 # SongRemote downloads
 
-Choose the app for your device. SONG Relay is available as a signed debug build. The separate phone controller is pending.
+Choose the app for your device. Both apps are available as signed debug builds for personal testing.
 
 | App | Device | APK filename |
 | --- | --- | --- |
 | [SONG Relay](https://github.com/civictyper/songremote-downloads/releases/tag/wake-relay) | Formuler Z11 Pro | [wake-relay.apk](https://github.com/civictyper/songremote-downloads/releases/download/wake-relay/wake-relay.apk) |
-| [SongRemote](https://github.com/civictyper/songremote-downloads/releases/tag/songremote) | Samsung Galaxy Z Fold 8 | `songremote.apk` |
+| [SONG Remote](https://github.com/civictyper/songremote-downloads/releases/tag/songremote) | Samsung Galaxy Z Fold 8 | [songremote.apk](https://github.com/civictyper/songremote-downloads/releases/download/songremote/songremote.apk) |
 
 ## Installing with Downloader
 
